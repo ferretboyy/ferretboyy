@@ -22,7 +22,7 @@
 </tr>
 <div align="centre">
 <img width="208" height="272" alt="pony-town-d- malfoy , sign tree🎄!-fly-blinking-padded-toy194-4x" src="https://github.com/user-attachments/assets/40f042a1-6908-46ef-abae-71d90b76b6b8" />
-<p><sub>dont touch dont touch le ferret boy he bites..</sub></p>
+<p><sub>dont touch dont touch ferret boy he bites..</sub></p>
 <div align="center">  
 
 
