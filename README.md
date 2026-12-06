@@ -11,7 +11,7 @@
 <p><sub>wip</sub></p>
 <p><sub><strong>wip</sub><strong></p>
 <p><sub>@ann1hilation has #rosefarts >.<</sub></p>
-<a href="https://www.tiktok.com/@deathroaches">click here for my tiktok !</a> <p><sub>(i moot sometimes just ask)
+<a href="https://www.tiktok.com/@deathroaches">click here for my tiktok!!</a> 
 
 <div align="center">  
 <img width="601" height="16" alt="883x70" src="https://github.com/user-attachments/assets/5032e4b2-0b91-4428-966b-834c6630cff9" </sub></p>
