@@ -7,7 +7,7 @@
 <h1>READ</h1>
 <img width="601" height="16" alt="883x70" src="https://github.com/user-attachments/assets/5032e4b2-0b91-4428-966b-834c6630cff9" />
 <p><sub>hai i go by mimi + other nicknames, rarely by my full name unless by an authoritative figure. i dont talk alot unless with my friends but int or c+h if u want :3</</p>
-<p><sub><strong>please understand that im mostly afk/sleeping so i might not reply to every whisper</sub><strong></p>
+<p><sub><strong>please understand that im mostly offtab/sleeping so i might not reply to every whisper</sub><strong></p>
 <p><sub>wip</sub></p>
 <sub><strong>wip</sub><strong></p>
 <p><sub>@ann1hilation has #rosefarts >.<</sub></p>
