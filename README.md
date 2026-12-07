@@ -23,7 +23,7 @@
 <div align="centre">
 <img width="196" height="276" alt="pony-town-draco malfoy , sign tree🎄!-fly-blinking-padded-toy194-4x (1)" src="https://github.com/user-attachments/assets/ef0fea34-98fa-4822-8c9b-de659ff319d9" />
 
-<p><sub>making small collection (ples stop comparing me to other draco im trying my best to keep my lovely dracos seperate from their cute dracos)</sub></p>
+<p><sub>my little ferret boy , making small collection (ples stop comparing me to other draco im trying my best to keep my lovely dracos seperate from their cute dracos)</sub></p>
 <div align="center">  
 
 
