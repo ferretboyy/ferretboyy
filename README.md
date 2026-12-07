@@ -24,7 +24,7 @@
 <img width="98" height="138" alt="pony-town-draco malfoy , sign tree🎄!-fly-blinking-padded-toy194-4x (1)" src="https://github.com/user-attachments/assets/ef0fea34-98fa-4822-8c9b-de659ff319d9" />
  <img width="98" height="138" alt="pony-town-draco , c+h , &#39; sign tree🎄!-fly-blinking-padded-toy491-4x (2)" src="https://github.com/user-attachments/assets/2ca6284d-354a-402a-bd11-b1c8236c6d3f" />
 
-<p><sub>dont touch ferret boy he bites..</sub></p>
+<p><sub>scary ferrets</sub></p>
 <div align="center">  
 
 
