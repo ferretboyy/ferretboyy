@@ -11,7 +11,7 @@
 <p><sub>wip</sub></p>
 <sub><strong>wip</sub><strong></p>
 <p><sub>@ann1hilation has #rosefarts >.<</sub></p>
-<a href="https://www.tiktok.com/@deathroaches">click here for my tiktok!!</a>  <p><sub>u will get flashed by my cute face
+<a href="https://www.tiktok.com/@deathroaches">click here for my tiktok!!</a>  <p><sub>if u wanna get flashed by my cuteness
 
 
 <div align="center">  
