@@ -9,8 +9,8 @@
 <p><sub>hai i go by mimi + other nicknames, rarely by my full name unless by an authoritative figure. i dont talk alot unless with my friends but int or c+h if u want :3</</p>
 <p><sub><strong>please understand that im mostly offtab/sleeping so i might not reply to every whisper</sub><strong></p>
 <p><sub>wip</sub></p>
-<sub><strong>wip</sub><strong></p>
-<p><sub>@ann1hilation has #rosefarts >.<</sub></p>
+<sub><strong>@ann1hilation has #rosefarts >.<</sub><strong></p>
+<p><sub>p.s. ive become rllyy soft lately due to things so plspls be patient with me</sub></p>
 <a href="https://www.tiktok.com/@deathroaches">click here for my tiktok!!</a>  <p><sub>if u wanna get flashed by my cuteness
 
 
